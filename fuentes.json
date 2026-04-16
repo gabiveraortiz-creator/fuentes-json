@@ -1,0 +1,12 @@
+{
+"sources": [
+{
+"name": "Fuente 1 - Ejemplo",
+"url": "https://speed.hetzner.de/100MB.bin"
+},
+{
+"name": "Fuente 2 - Ejemplo",
+"url": "https://ipv4.download.thinkbroadband.com/100MB.zip"
+}
+]
+}
